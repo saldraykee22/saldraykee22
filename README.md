@@ -53,7 +53,7 @@ My job is to ask the question, choose the method, and check every number against
 | **[HOOP](https://github.com/saldraykee22/hoop-city-super-app)** | Her şehre uyarlanabilir şehir süper uygulaması: tarihli fiyat, sahte yoruma karşı tasarım; pilot Isparta, ikinci prototip Edirne (vitrin, kod kapalı) · *City super-app built for any city: dated prices, reviews designed against fakes; piloted in Isparta (showcase, closed source)* |
 | **[Editbay](https://github.com/saldraykee22/editbay)** | Yapay zekâ ajanının doğrulanmış, geri alınabilir komutlarla video kurgusu yaptığı masaüstü uygulaması (Electron + FFmpeg). 10 senaryoluk ölçüm testi, iki modelde 10/10 · *Desktop video studio where an AI agent edits the timeline through validated, undoable commands. 10-case eval suite, 10/10 on two models* |
 | **[Rasattrading MCP](https://github.com/saldraykee22/rasattrading-mcp)** | Yapay zekâ ajanları için Binance piyasa verisi ve fiyat hareketi analizi sunan MCP sunucusu; 39 araç, 525 test · *MCP server giving AI agents Binance market data and price-action analysis; 39 tools, 525 tests* |
-| **[LongBridge AI](https://github.com/saldraykee22/LongBridge-AI-Trading)** | BIST, ABD ve kripto için çok ajanlı analiz terminali (FastAPI + Next.js) · *Multi-agent analysis terminal for BIST, US and crypto (FastAPI + Next.js)* |
+| **[Şarj piyasası analizi](https://github.com/saldraykee22/sarj-piyasasi)** | EPDK'nın 29 aylık raporunu PDF'ten makine okunur veriye çevirip doğrulayan, Türkiye elektrikli araç şarj piyasası analizi: 7 bulgu, 17 kontrol, tek sayfa özet · *Turkish EV charging market from 29 EPDK reports: extracted, cross-checked, 7 findings* |
 
 ---
 
