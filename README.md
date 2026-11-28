@@ -46,6 +46,16 @@ My job is to ask the question, choose the method, and check every number against
 
 ---
 
+### 🧰 Yazılım ve ürünler · Software & products
+
+| Proje · Project | Ne yapıyor · What it does |
+|---|---|
+| **[Editbay](https://github.com/saldraykee22/editbay)** | Yapay zekâ ajanının doğrulanmış, geri alınabilir komutlarla video kurgusu yaptığı masaüstü uygulaması (Electron + FFmpeg). 10 senaryoluk ölçüm testi, iki modelde 10/10 · *Desktop video studio where an AI agent edits the timeline through validated, undoable commands. 10-case eval suite, 10/10 on two models* |
+| **[Rasattrading MCP](https://github.com/saldraykee22/rasattrading-mcp)** | Yapay zekâ ajanları için Binance piyasa verisi ve fiyat hareketi analizi sunan MCP sunucusu; 39 araç, 525 test · *MCP server giving AI agents Binance market data and price-action analysis; 39 tools, 525 tests* |
+| **[LongBridge AI](https://github.com/saldraykee22/LongBridge-AI-Trading)** | BIST, ABD ve kripto için çok ajanlı analiz terminali (FastAPI + Next.js) · *Multi-agent analysis terminal for BIST, US and crypto (FastAPI + Next.js)* |
+
+---
+
 ### 🧪 Yöntemler · Methods
 
 `ön kayıt · pre-registration` `blok bootstrap` `Bonferroni` `kontrol grubu · control group`
@@ -56,6 +66,8 @@ My job is to ask the question, choose the method, and check every number against
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![Claude](https://img.shields.io/badge/Claude_Code-D97757?logo=anthropic&logoColor=white)
 ![Codex](https://img.shields.io/badge/Codex-412991?logo=openai&logoColor=white)
