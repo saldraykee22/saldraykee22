@@ -57,6 +57,14 @@ My job is to ask the question, choose the method, and check every number against
 
 ---
 
+### 🤝 Açık kaynak katkıları · Open-source contributions
+
+| Proje · Project | Katkı · Contribution |
+|---|---|
+| **[AvenoxBeyin](https://github.com/avenoxai/avenoxbeyin)** | OpenBot desteği: ajan çalışma alanı köprüsü, `--harness openbot` CLI/makbuz uyumu, salt okunur ajan denetimi; bakımcı incelemesinden geçip 3.20.0 sürümüne alındı ([#1000](https://github.com/avenoxai/avenoxbeyin/pull/1000)) · macOS/Linux başlatıcı denetimi düzeltmesi, birleştirildi ([#999](https://github.com/avenoxai/avenoxbeyin/pull/999)) · *OpenBot support accepted into the 3.20.0 release after maintainer review; doctor launcher fix merged* |
+
+---
+
 ### 🧪 Yöntemler · Methods
 
 `ön kayıt · pre-registration` `blok bootstrap` `Bonferroni` `kontrol grubu · control group`
