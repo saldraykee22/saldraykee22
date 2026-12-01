@@ -61,7 +61,7 @@ My job is to ask the question, choose the method, and check every number against
 
 | Proje · Project | Katkı · Contribution |
 |---|---|
-| **[AvenoxBeyin](https://github.com/avenoxai/avenoxbeyin)** | OpenBot desteği: ajan çalışma alanı köprüsü, `--harness openbot` CLI/makbuz uyumu, salt okunur ajan denetimi; bakımcı incelemesinden geçip 3.20.0 sürümüne alındı ([#1000](https://github.com/avenoxai/avenoxbeyin/pull/1000)) · macOS/Linux başlatıcı denetimi düzeltmesi, birleştirildi ([#999](https://github.com/avenoxai/avenoxbeyin/pull/999)) · *OpenBot support accepted into the 3.20.0 release after maintainer review; doctor launcher fix merged* |
+| **[AvenoxBeyin](https://github.com/avenoxai/avenoxbeyin)** | OpenBot desteği: ajan çalışma alanı köprüsü, `--harness openbot` CLI/makbuz uyumu, salt okunur ajan denetimi; bakımcı incelemesinden geçip [3.20.0](https://github.com/avenoxai/avenoxbeyin/releases/tag/v3.20.0) sürümüyle yayımlandı, canlı OpenBot sunucusunda doğrulandı ([#1000](https://github.com/avenoxai/avenoxbeyin/pull/1000)) · macOS/Linux başlatıcı denetimi düzeltmesi, 3.19.0'da yayımlandı ([#999](https://github.com/avenoxai/avenoxbeyin/pull/999)) · *OpenBot support shipped in 3.20.0 after maintainer review and verified on a live OpenBot server; doctor launcher fix shipped in 3.19.0* |
 
 ---
 
